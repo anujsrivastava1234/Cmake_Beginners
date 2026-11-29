@@ -1,4 +1,5 @@
 # cmake ..
+# cmake -S .. -G .
 # cmake --build .
 # ./Executable
 

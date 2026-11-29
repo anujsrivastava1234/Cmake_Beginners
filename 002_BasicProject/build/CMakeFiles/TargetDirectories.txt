@@ -1,0 +1,4 @@
+/Users/anuj/Desktop/CMake_Beginners/002_BasicProject/build/CMakeFiles/Library.dir
+/Users/anuj/Desktop/CMake_Beginners/002_BasicProject/build/CMakeFiles/Executable.dir
+/Users/anuj/Desktop/CMake_Beginners/002_BasicProject/build/CMakeFiles/edit_cache.dir
+/Users/anuj/Desktop/CMake_Beginners/002_BasicProject/build/CMakeFiles/rebuild_cache.dir
