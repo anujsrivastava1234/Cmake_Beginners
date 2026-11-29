@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/anuj/Desktop/CMake_Beginners/build",
+  "command": "/usr/bin/clang++ -g -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -mmacosx-version-min=26.6 -o CMakeFiles/Executable.dir/main.cpp.o -c /Users/anuj/Desktop/CMake_Beginners/001_HelloWorld/main.cpp",
+  "file": "/Users/anuj/Desktop/CMake_Beginners/001_HelloWorld/main.cpp",
+  "output": "CMakeFiles/Executable.dir/main.cpp.o"
+}
+]

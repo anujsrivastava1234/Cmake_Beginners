@@ -1,0 +1,3 @@
+/Users/anuj/Desktop/CMake_Beginners/001_HelloWorld/build/CMakeFiles/Executable.dir
+/Users/anuj/Desktop/CMake_Beginners/001_HelloWorld/build/CMakeFiles/edit_cache.dir
+/Users/anuj/Desktop/CMake_Beginners/001_HelloWorld/build/CMakeFiles/rebuild_cache.dir
