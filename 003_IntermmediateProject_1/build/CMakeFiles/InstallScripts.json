@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/anuj/Desktop/CMake_Beginners/003_IntermmediateProject_1/build/cmake_install.cmake",
+		"/Users/anuj/Desktop/CMake_Beginners/003_IntermmediateProject_1/build/src/cmake_install.cmake",
+		"/Users/anuj/Desktop/CMake_Beginners/003_IntermmediateProject_1/build/inc/cmake_install.cmake",
+		"/Users/anuj/Desktop/CMake_Beginners/003_IntermmediateProject_1/build/app/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
